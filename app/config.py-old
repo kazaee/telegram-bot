@@ -1,0 +1,14 @@
+# app/config.py
+
+# توکن تلگرام
+TELEGRAM_BOT_TOKEN = "7306585472:AAGGog-lOg8OD3pRFCMHe1doyhNl1zfBcnE"
+
+# تنظیمات دیتابیس PostgreSQL
+DB_USER = "vpnbot_user"
+DB_PASSWORD = "@Mir2020"
+DB_HOST = "localhost"
+DB_PORT = "5432"
+DB_NAME = "vpnbot_db"
+
+# آدرس اتصال به دیتابیس
+DATABASE_URL = f"postgresql+psycopg2://{DB_USER}:{DB_PASSWORD}@{DB_HOST}:{DB_PORT}/{DB_NAME}"

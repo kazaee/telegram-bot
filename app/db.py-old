@@ -1,0 +1,20 @@
+# app/db.py
+from sqlalchemy import create_engine
+from sqlalchemy.ext.declarative import declarative_base
+from sqlalchemy.orm import sessionmaker
+import os
+from dotenv import load_dotenv
+
+# بارگذاری متغیرهای محیطی
+load_dotenv()
+
+DATABASE_URL = os.getenv("DATABASE_URL")
+
+# اتصال به دیتابیس
+engine = create_engine(DATABASE_URL)
+
+# ساخت SessionLocal برای مدیریت سشن‌ها
+SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
+
+# پایه برای تعریف مدل‌ها
+Base = declarative_base()
